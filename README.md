@@ -28,4 +28,4 @@ Bu proje basit bir göz ve etrafındaki çubuklardan oluşan animasyonlu bir tas
 
 ---
 
-## 📂 Dosya Yapısı
+
